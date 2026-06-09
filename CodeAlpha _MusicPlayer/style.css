@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.player {
+    background: #ffffff;
+    width: 340px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    animation: fadeIn 1s ease;
+}
+
+.player h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.song-box {
+    background: #f1f8ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.song-box:hover {
+    transform: scale(1.03);
+}
+
+#title {
+    color: #222;
+}
+
+#artist {
+    color: #666;
+    font-size: 14px;
+}
+
+.spotify-btn {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    background: #81c784;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.spotify-btn:hover {
+    background: #43a047;
+    transform: scale(1.05);
+}
+
+.controls {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px 0;
+}
+
+.controls button {
+    padding: 10px 14px;
+    font-size: 18px;
+    border: none;
+    border-radius: 50%;
+    background: #90caf9;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.controls button:hover {
+    background: #42a5f5;
+    transform: scale(1.1);
+}
+
+iframe {
+    border-radius: 12px;
+    margin-top: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+iframe:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
